@@ -1,0 +1,6 @@
+kedro
+matplotlib
+numpy
+pandas
+scikit-learn
+seaborn

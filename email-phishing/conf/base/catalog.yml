@@ -1,0 +1,11 @@
+raw_emails:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/email_phishing_data.csv
+
+preprocessed_emails:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/preprocessed_emails.csv
+
+rf_model:
+  type: pickle.PickleDataset
+  filepath: data/06_models/rf_model.pkl
